@@ -1,0 +1,29 @@
+
+## Results and Observations
+
+### 1. SARSA
+- SARSA demonstrates a relatively stable learning curve.
+- Rewards mostly remain between -20 and -30.
+- It learns a safer route by considering exploratory actions.
+
+### 2. Q-Learning
+- Q-Learning shows greater fluctuations in episode rewards.
+- Some episodes receive significantly lower rewards.
+- Its greedy target can favor a shorter route close to the cliff.
+
+### 3. Comparison
+
+SARSA performs better in terms of observed episode rewards
+in this experiment.
+
+SARSA is an on-policy algorithm, whereas Q-Learning
+is an off-policy algorithm.
+
+The difference in their learning behaviour demonstrates
+the importance of exploration in Reinforcement Learning.
+
+### 4. Conclusion
+
+This experiment illustrates how on-policy and off-policy
+learning approaches can produce different behaviours
+in the Cliff Walking environment.
