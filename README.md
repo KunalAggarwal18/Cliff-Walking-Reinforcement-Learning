@@ -118,7 +118,7 @@ This illustrates an important difference between On-Policy and Off-Policy learni
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/KunalAggarwal18/Cliff-Walking-Reinforcement-Learning.git
 ```
 
 ### Step 2: Navigate to the project directory
