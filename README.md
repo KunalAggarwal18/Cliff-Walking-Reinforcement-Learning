@@ -81,7 +81,7 @@ Cliff-Walking-Reinforcement-Learning/
 
 The performance of SARSA and Q-Learning was evaluated by recording the total reward obtained in each episode.
 
-A 50-episode moving average was used to smooth the reward curves and understand the overall learning trends.
+And for comparison 50-episode moving average was used to smooth the reward curves and understand the overall learning trends.
 
 ### SARSA Learning Curve
 
